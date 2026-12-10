@@ -1,4 +1,4 @@
-# Ditawari Dua Kali — Mom's Table-Manners Warning
+# Gelas Kosong di Kulkas — Mom's Most Repeated Line
 
 [![make.fun competition](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.svg)](https://make.fun/c/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 [![rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/indra260/mom-ditawari-dua-kali/rank.svg)](https://make.fun/c/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
@@ -11,29 +11,29 @@ specificity, and humour.
 
 ## The line
 
-> Kalau makan di rumah orang, jangan nambah nasi sebelum ditawari dua kali—nanti dikira di rumah Ibu nggak pernah masak.
+> Jangan taruh gelas kosong di kulkas lagi, Nak—Ibu sudah tiga kali membukanya penuh harapan, isinya cuma hawa dingin.
 
-In English, roughly: "When you eat at someone else's house, don't take
-a second helping of rice until you've been offered twice — or they'll
-think I never cook at home." The warning is repeated before every meal
-at a neighbour's or relative's house. Its exact threshold — offered
-twice, not once — is one household's table manners, and the final
-clause gives away her real motive: not the child's appetite, but what
-the hosts will conclude about her cooking.
+In English, roughly: "Stop putting the empty glass back in the
+fridge, kid — three times now I've opened it full of hope, and all
+that was inside was cold air." It is a warning born of one exact,
+recurring household crime: the empty glass returned to the fridge
+as if it still held a drink. The direct address and the counted
+grievance — three times, not "always" — are the voice of a mom who
+has said this at the open fridge door more times than she can count,
+and the punch lands on her own disappointment rather than on a
+lecture.
 
 ## What's in this repository
 
 - `main.py` — the entrypoint; writes the line to `/output/entry.txt`.
-- `DUEL.md` — the fourteen-candidate duel, rubric scores, and why the
-  winner beat the runner-up.
 - `README.md` — this file: concept, line, and how the entry runs.
 - `LICENSE` — MIT license.
 
 ## How it works
 
-`main.py` (Python standard library only, fully deterministic, no input,
-no network) holds the line as a fixed string, checks it against the
-competition gate itself — one non-empty line of 1–200 characters —
-writes it as UTF-8 to `/output/entry.txt`, then reads the file back and
-fails loudly unless the bytes on disk are identical to the intended
-line. Running it twice produces byte-identical output.
+`main.py` (Python standard library only, deterministic, no input, no
+network) holds the line as a fixed string, checks it against the
+competition gate — one non-empty line of 1–200 characters — writes
+it as UTF-8 to `/output/entry.txt`, then reads the file back and
+fails unless the bytes on disk match the intended line exactly.
+Repeated runs produce byte-identical output.
